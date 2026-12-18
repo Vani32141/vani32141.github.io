@@ -2756,3 +2756,270 @@ main {
     }
 
 }
+
+/* ==========================================
+   SOUNDSPACE 2.0 — FOREST & IVORY UPDATE
+   ========================================== */
+
+:root {
+    --background: #F4F1E8;
+    --background-deep: #E8E3D8;
+    --surface: rgba(255, 255, 255, 0.88);
+    --surface-solid: #FFFFFF;
+    --text: #252A24;
+    --muted: #70776D;
+    --border: rgba(53, 69, 54, 0.14);
+
+    --forest: #354536;
+    --forest-dark: #26352A;
+    --sage: #879477;
+    --sage-light: #E6EDDF;
+    --gold: #D5AD63;
+
+    --purple: #354536;
+    --purple-light: #E6EDDF;
+
+    --shadow: 0 20px 55px rgba(45, 57, 43, 0.11);
+    --soft-shadow: 0 9px 28px rgba(45, 57, 43, 0.07);
+}
+
+/* Main background */
+
+body {
+    background:
+        radial-gradient(
+            circle at 90% 12%,
+            rgba(156, 175, 136, 0.13),
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #F7F4ED,
+            #F1EEE6 55%,
+            #E8EDE3
+        );
+    color: var(--text);
+}
+
+/* Header and branding */
+
+.site-header {
+    background: rgba(247, 244, 237, 0.91);
+    border-bottom: 1px solid rgba(53, 69, 54, 0.12);
+    box-shadow: 0 4px 20px rgba(45, 57, 43, 0.035);
+}
+
+.logo {
+    color: var(--forest) !important;
+}
+
+.logo-mark {
+    background: var(--forest) !important;
+    color: white;
+    box-shadow: 0 5px 15px rgba(53, 69, 54, 0.2);
+}
+
+.logo-copy small {
+    color: var(--sage) !important;
+}
+
+/* Navigation */
+
+.nav-btn {
+    color: #626A5E;
+}
+
+.nav-btn:hover {
+    background: var(--sage-light);
+    color: var(--forest);
+}
+
+.nav-btn.active {
+    background: var(--forest) !important;
+    color: white !important;
+    box-shadow: 0 6px 18px rgba(53, 69, 54, 0.17);
+}
+
+/* Headings and links */
+
+.hero-natural h1 {
+    color: var(--forest);
+}
+
+.hero-natural h1 em,
+.home-note-copy h2 em {
+    color: var(--sage);
+}
+
+.hero-natural .eyebrow,
+.section-intro .eyebrow,
+.home-note-copy .eyebrow {
+    color: #77836D;
+}
+
+a {
+    color: var(--forest);
+}
+
+a:hover {
+    color: var(--sage);
+}
+
+/* Main call-to-action */
+
+.hero-cta,
+.surprise-button {
+    background: var(--forest) !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 9px 22px rgba(53, 69, 54, 0.17);
+}
+
+.hero-cta:hover,
+.surprise-button:hover {
+    background: var(--forest-dark) !important;
+    transform: translateY(-2px);
+}
+
+/* Keep the mood cards soft and pastel */
+
+.emotion-card {
+    color: var(--text);
+    border: 1px solid rgba(53, 69, 54, 0.09);
+    box-shadow: var(--soft-shadow);
+    isolation: auto;
+}
+
+.emotion-card::before {
+    display: none;
+}
+
+.happiness-card {
+    background: linear-gradient(145deg, #FFFDF1, #F5EBC9) !important;
+}
+
+.sadness-card {
+    background: linear-gradient(145deg, #F5FAFC, #DCE8ED) !important;
+}
+
+.anger-card {
+    background: linear-gradient(145deg, #FFF6F2, #F1D9D1) !important;
+}
+
+.anxiety-card {
+    background: linear-gradient(145deg, #F9F7FD, #E5DFF1) !important;
+}
+
+.irritation-card {
+    background: linear-gradient(145deg, #FBF5E9, #EDE0C9) !important;
+}
+
+.emotion-name {
+    color: var(--forest) !important;
+}
+
+.emotion-description {
+    color: #697064 !important;
+}
+
+.card-explore {
+    color: var(--forest) !important;
+    font-weight: 700;
+}
+
+.emotion-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow);
+}
+
+/* Photography */
+
+.hero-image,
+.home-note-image {
+    overflow: hidden;
+    border: 1px solid rgba(53, 69, 54, 0.1);
+    box-shadow: var(--shadow);
+}
+
+.hero-image {
+    background-position: center;
+    transition: transform 0.4s ease;
+}
+
+.hero-image:hover {
+    transform: scale(1.01);
+}
+
+.hero-image-caption {
+    background: rgba(244, 241, 232, 0.92);
+    color: var(--forest);
+}
+
+.home-note-section {
+    background: rgba(232, 237, 223, 0.72);
+    border: 1px solid rgba(53, 69, 54, 0.08);
+    box-shadow: var(--soft-shadow);
+}
+
+.home-note-image {
+    background-position: center;
+    transition: transform 0.4s ease;
+}
+
+.home-note-image:hover {
+    transform: scale(1.015);
+}
+
+.home-note-signoff {
+    color: var(--forest);
+}
+
+/* Song cards and player */
+
+.song-card,
+.song-item {
+    border-color: var(--border);
+    box-shadow: var(--soft-shadow);
+}
+
+.player-section {
+    background: var(--forest) !important;
+    color: #FFFFFF;
+    box-shadow: var(--shadow);
+}
+
+.listen-button {
+    color: #FFFFFF;
+}
+
+/* Footer */
+
+.site-footer {
+    background: #E8E3D8 !important;
+    border-top: 1px solid rgba(53, 69, 54, 0.12);
+    color: #626A5E;
+}
+
+.site-footer strong {
+    color: var(--forest);
+}
+
+/* Accessibility: keyboard focus */
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid var(--sage);
+    outline-offset: 4px;
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+
