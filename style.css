@@ -3569,3 +3569,26 @@ nav ul,
     border: none !important;
     box-shadow: none !important;
 }
+
+
+/* Fix the border around the SoundSpace home note section */
+
+.home-note-section {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.home-note-copy {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.home-note-section::before,
+.home-note-section::after,
+.home-note-copy::before,
+.home-note-copy::after {
+    border: none !important;
+    box-shadow: none !important;
+}
