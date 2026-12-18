@@ -3255,3 +3255,236 @@ nav ul,
         font-size: clamp(2.7rem, 13vw, 4rem);
     }
 }
+
+
+/* =========================================
+   SOUNDSPACE 2.0 — DISPLAY & COLOUR FIX
+   ========================================= */
+
+/* 1. Restore the warm SoundSpace background */
+:root {
+    --background: #f4f1ea;
+    --background-deep: #e8e3d8;
+    --surface: rgba(255, 255, 255, 0.82);
+    --surface-solid: #ffffff;
+    --text: #252a24;
+    --muted: #70776d;
+    --border: rgba(77, 91, 73, 0.14);
+
+    --purple: #7564a8;
+    --purple-light: #ebe6f5;
+    --sage: #9caf88;
+    --sage-light: #e6eddf;
+    --gold: #d5ad63;
+    --blue: #7897a6;
+    --rose: #c98585;
+    --orange: #cf9565;
+}
+
+/* 2. Prevent unwanted horizontal scrolling */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0;
+    overflow-x: clip;
+    background: var(--background);
+    color: var(--text);
+}
+
+/* 3. Make all major sections fit the screen */
+header,
+nav,
+main,
+footer,
+section,
+.page,
+.container {
+    max-width: 100%;
+}
+
+main,
+section,
+.page,
+.container {
+    min-width: 0;
+}
+
+/* 4. Stop images and media from stretching the page */
+img,
+video,
+iframe,
+svg {
+    max-width: 100%;
+}
+
+img {
+    height: auto;
+}
+
+/* 5. Correct the navigation layout */
+header,
+.site-header,
+.navbar {
+    width: 100%;
+    max-width: 100%;
+}
+
+header,
+.navbar,
+.nav-container,
+.header-inner {
+    min-width: 0;
+}
+
+header .container,
+.navbar .container,
+.nav-container,
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    width: 100%;
+    max-width: 1500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* 6. Keep the SoundSpace logo inside the screen */
+.logo,
+.brand,
+.site-logo,
+header h1 {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+.logo a,
+.brand a,
+.site-logo a,
+header h1 a {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+/* 7. Allow navigation links to wrap naturally */
+.nav-links,
+nav ul,
+.nav-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: clamp(10px, 1.5vw, 25px);
+    min-width: 0;
+    max-width: 100%;
+}
+
+/* 8. Keep the hero content centred and responsive */
+.hero,
+.hero-content {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: clamp(18px, 5vw, 70px);
+    padding-right: clamp(18px, 5vw, 70px);
+}
+
+.hero h1,
+.hero-content h1 {
+    max-width: 100%;
+    overflow-wrap: break-word;
+    font-size: clamp(2.8rem, 7vw, 6.5rem);
+}
+
+/* 9. Keep mood cards within the available width */
+.mood-grid,
+.moods-grid,
+.emotion-grid {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.mood-card,
+.emotion-card {
+    min-width: 0;
+    max-width: 100%;
+}
+
+/* 10. Keep the warm background consistent */
+#home-page,
+#emotion-page,
+#why-page,
+#about-page,
+#feedback-page,
+#insights-page {
+    background-color: transparent;
+}
+
+/* 11. Responsive layout for tablets and phones */
+@media (max-width: 900px) {
+    header,
+    .site-header,
+    .navbar {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    header .container,
+    .nav-container,
+    .header-inner {
+        justify-content: center;
+    }
+
+    .nav-links,
+    nav ul,
+    .nav-menu {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    header,
+    .site-header,
+    .navbar {
+        padding: 14px 16px;
+    }
+
+    .logo,
+    .brand,
+    .site-logo,
+    header h1 {
+        text-align: center;
+        font-size: clamp(1.35rem, 6vw, 2rem);
+    }
+
+    .nav-links,
+    nav ul,
+    .nav-menu {
+        gap: 8px;
+    }
+
+    .hero h1,
+    .hero-content h1 {
+        font-size: clamp(2.7rem, 13vw, 4rem);
+    }
+}
