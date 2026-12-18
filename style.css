@@ -12,202 +12,45 @@
    ========================================= */
 
 :root {
+    /* Main backgrounds */
+    --background: #F5F0E7;
+    --background-deep: #E9E0D3;
 
-    --background:
-        #f4f1ea;
+    /* Cards and surfaces */
+    --surface: rgba(255, 252, 247, 0.88);
+    --surface-solid: #FFFCF7;
 
-    --background-deep:
-        #e8e3d8;
+    /* Text */
+    --text: #292B25;
+    --muted: #77766D;
+    --border: rgba(54, 69, 55, 0.16);
 
-    --surface:
-        rgba(255, 255, 255, 0.82);
+    /* New SoundSpace identity */
+    --forest: #304C3B;
+    --forest-light: #E1E9DF;
+    --brown: #A87555;
+    --brown-light: #F0E3D7;
+    --cream: #F5F0E7;
+    --pink: #D5A1A1;
+    --pink-light: #F4E5E3;
 
-    --surface-solid:
-        #ffffff;
+    /* Existing theme variables */
+    --purple: #385744;
+    --purple-light: #E4EADF;
 
-    --text:
-        #252a24;
+    --sage: #526B55;
+    --sage-light: #E8EDE3;
 
-    --muted:
-        #70776d;
+    --gold: #B58A52;
+    --blue: #899D99;
+    --rose: #C98F91;
+    --orange: #C9855D;
 
-    --border:
-        rgba(77, 91, 73, 0.14);
-
-    --purple:
-        #7564a8;
-
-    --purple-light:
-        #ebe6f5;
-
-    --sage:
-        #9caf88;
-
-    --sage-light:
-        #e6eddf;
-
-    --gold:
-        #d5ad63;
-
-    --blue:
-        #7897a6;
-
-    --rose:
-        #c98585;
-
-    --orange:
-        #cf9565;
-
-    --shadow:
-        0 20px 60px rgba(
-            54,
-            64,
-            49,
-            0.12
-        );
-
-    --soft-shadow:
-        0 10px 30px rgba(
-            54,
-            64,
-            49,
-            0.07
-        );
-
+    /* Shadows */
+    --shadow: 0 20px 60px rgba(42, 55, 43, 0.12);
+    --soft-shadow: 0 10px 30px rgba(42, 55, 43, 0.08);
 }
 
-
-* {
-
-    box-sizing:
-        border-box;
-
-}
-
-
-html {
-
-    scroll-behavior:
-        smooth;
-
-}
-
-
-body {
-
-    margin:
-        0;
-
-    min-height:
-        100vh;
-
-    background:
-        linear-gradient(
-            135deg,
-            #f7f4ed 0%,
-            #f1eee6 45%,
-            #e8eee3 100%
-        );
-
-    color:
-        var(--text);
-
-    font-family:
-        "DM Sans",
-        sans-serif;
-
-    overflow-x:
-        hidden;
-
-}
-
-
-body::before {
-
-    content:
-        "";
-
-    position:
-        fixed;
-
-    width:
-        500px;
-
-    height:
-        500px;
-
-    top:
-        -220px;
-
-    right:
-        -150px;
-
-    border-radius:
-        50%;
-
-    background:
-        radial-gradient(
-            circle,
-            rgba(
-                156,
-                175,
-                136,
-                0.25
-            ),
-            transparent 70%
-        );
-
-    pointer-events:
-        none;
-
-    z-index:
-        -1;
-
-}
-
-
-body::after {
-
-    content:
-        "";
-
-    position:
-        fixed;
-
-    width:
-        550px;
-
-    height:
-        550px;
-
-    bottom:
-        -280px;
-
-    left:
-        -220px;
-
-    border-radius:
-        50%;
-
-    background:
-        radial-gradient(
-            circle,
-            rgba(
-                213,
-                173,
-                99,
-                0.16
-            ),
-            transparent 70%
-        );
-
-    pointer-events:
-        none;
-
-    z-index:
-        -1;
-
-}
 
 
 /* =========================================
