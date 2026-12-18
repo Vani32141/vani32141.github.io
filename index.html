@@ -1,1128 +1,386 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
-
-  <title>SoundSpace — Feel. Discover. Listen.</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoundSpace — Feel. Discover. Listen.</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Outfit:wght@400;500;600;700&display=swap"
-        rel="stylesheet"
-    >
-
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=20261218">
 </head>
-
-
 <body>
 
-
-<!-- =====================================================
-     HEADER
-     ===================================================== -->
-
 <header class="site-header">
-
-    <div class="logo">
-        SoundSpace
-    </div>
+    <a class="logo" href="#" aria-label="SoundSpace home">
+        <span class="logo-mark" aria-hidden="true">♫</span>
+        <span class="logo-copy">
+            <strong>SoundSpace</strong>
+            <small>Feel. Discover. Listen.</small>
+        </span>
+    </a>
 
     <nav class="main-nav">
-
-        <button
-            id="home-nav"
-            class="nav-btn active"
-        >
-            Home
-        </button>
-
-        <button
-            id="why-nav"
-            class="nav-btn"
-        >
-            Why It Works
-        </button>
-
-        <button
-            id="about-nav"
-            class="nav-btn"
-        >
-            About
-        </button>
-
-        <button
-            id="feedback-nav"
-            class="nav-btn"
-        >
-            Feedback
-        </button>
-
-        <button
-            id="insights-nav"
-            class="nav-btn"
-        >
-            Insights
-        </button>
-
+        <button id="home-nav" class="nav-btn active">Home</button>
+        <button id="why-nav" class="nav-btn">Why It Works</button>
+        <button id="about-nav" class="nav-btn">About</button>
+        <button id="feedback-nav" class="nav-btn">Feedback</button>
+        <button id="insights-nav" class="nav-btn">Insights</button>
     </nav>
-
 </header>
 
-
-<!-- =====================================================
-     HOME
-     ===================================================== -->
-
 <main id="home-page">
-
-    <section class="hero">
-
-        <p class="eyebrow">
-            YOUR MOOD • YOUR MOMENT • YOUR MUSIC
-        </p>
-
-        <h1>
-            Music for how you feel.
-        </h1>
-
-        <p class="hero-description">
-            Choose the emotion that best describes how you're feeling
-            and discover music selected to match your mood.
-        </p>
-
+    <section class="hero hero-natural" aria-labelledby="hero-title">
+        <div class="hero-copy">
+            <p class="eyebrow">YOUR MOOD. YOUR MOMENT. YOUR MUSIC.</p>
+            <h1 id="hero-title">How are you<br><em>feeling today?</em></h1>
+            <p class="hero-description">
+                Whatever your day feels like, there is music for the moment.
+                Choose a mood and find songs that meet you where you are.
+            </p>
+            <a class="hero-cta" href="#emotion-section">
+                Explore your mood <span aria-hidden="true">→</span>
+            </a>
+            <p class="hero-note">A little space to pause, feel and listen.</p>
+        </div>
+        <div class="hero-image" role="img"
+             aria-label="A relaxed listening space with headphones and warm natural light">
+            <span class="hero-image-caption">Make room for your moment.</span>
+        </div>
     </section>
 
-
-    <section class="emotion-section">
-
-        <h2>
-            How are you feeling?
-        </h2>
+    <section class="emotion-section" id="emotion-section">
+        <div class="section-intro">
+            <p class="eyebrow">START WITH A FEELING</p>
+            <h2>Find the sound that fits.</h2>
+            <p>There is no right or wrong mood. Choose the one that feels closest to you.</p>
+        </div>
 
         <div class="emotion-grid">
-
-
-            <button
-                type="button"
-                class="emotion-card happiness-card"
-                data-emotion="Happiness"
-            >
-
-                <span class="emotion-icon">
-                    😊
-                </span>
-
-                <span class="emotion-name">
-                    Happiness
-                </span>
-
-                <span class="emotion-description">
-                    Bright, energetic and joyful
-                </span>
-
-                <span class="card-explore">
-                    Explore mood →
-                </span>
-
+            <button type="button" class="emotion-card happiness-card" data-emotion="Happiness">
+                <span class="emotion-icon">😊</span>
+                <span class="emotion-name">Happiness</span>
+                <span class="emotion-description">Bright, energetic and joyful</span>
+                <span class="card-explore">Explore mood →</span>
             </button>
 
-
-            <button
-                type="button"
-                class="emotion-card sadness-card"
-                data-emotion="Sadness"
-            >
-
-                <span class="emotion-icon">
-                    😔
-                </span>
-
-                <span class="emotion-name">
-                    Sadness
-                </span>
-
-                <span class="emotion-description">
-                    Reflective, emotional and comforting
-                </span>
-
-                <span class="card-explore">
-                    Explore mood →
-                </span>
-
+            <button type="button" class="emotion-card sadness-card" data-emotion="Sadness">
+                <span class="emotion-icon">😔</span>
+                <span class="emotion-name">Sadness</span>
+                <span class="emotion-description">Reflective, emotional and comforting</span>
+                <span class="card-explore">Explore mood →</span>
             </button>
 
-
-            <button
-                type="button"
-                class="emotion-card anger-card"
-                data-emotion="Anger"
-            >
-
-                <span class="emotion-icon">
-                    😡
-                </span>
-
-                <span class="emotion-name">
-                    Anger
-                </span>
-
-                <span class="emotion-description">
-                    Intense, powerful and energetic
-                </span>
-
-                <span class="card-explore">
-                    Explore mood →
-                </span>
-
+            <button type="button" class="emotion-card anger-card" data-emotion="Anger">
+                <span class="emotion-icon">😡</span>
+                <span class="emotion-name">Anger</span>
+                <span class="emotion-description">Intense, powerful and energetic</span>
+                <span class="card-explore">Explore mood →</span>
             </button>
 
-
-            <button
-                type="button"
-                class="emotion-card anxiety-card"
-                data-emotion="Anxiety"
-            >
-
-                <span class="emotion-icon">
-                    😰
-                </span>
-
-                <span class="emotion-name">
-                    Anxiety
-                </span>
-
-                <span class="emotion-description">
-                    Calming, grounding and reassuring
-                </span>
-
-                <span class="card-explore">
-                    Explore mood →
-                </span>
-
+            <button type="button" class="emotion-card anxiety-card" data-emotion="Anxiety">
+                <span class="emotion-icon">😰</span>
+                <span class="emotion-name">Anxiety</span>
+                <span class="emotion-description">Calming, grounding and reassuring</span>
+                <span class="card-explore">Explore mood →</span>
             </button>
 
-
-            <button
-                type="button"
-                class="emotion-card irritation-card"
-                data-emotion="Irritation"
-            >
-
-                <span class="emotion-icon">
-                    😤
-                </span>
-
-                <span class="emotion-name">
-                    Irritation
-                </span>
-
-                <span class="emotion-description">
-                    Release tension and reset
-                </span>
-
-                <span class="card-explore">
-                    Explore mood →
-                </span>
-
+            <button type="button" class="emotion-card irritation-card" data-emotion="Irritation">
+                <span class="emotion-icon">😤</span>
+                <span class="emotion-name">Irritation</span>
+                <span class="emotion-description">Release tension and reset</span>
+                <span class="card-explore">Explore mood →</span>
             </button>
-
         </div>
-
     </section>
 
+    <section class="home-note-section" aria-label="About the SoundSpace experience">
+        <div class="home-note-image" role="img" aria-label="Headphones resting beside a record player"></div>
+        <div class="home-note-copy">
+            <p class="eyebrow">A SPACE THAT STARTS WITH YOU</p>
+            <h2>Not just what you want to hear.<br><em>How you want to feel.</em></h2>
+            <p>
+                SoundSpace makes music discovery feel more personal.
+                Start with your mood, explore a thoughtful collection,
+                and find a song that belongs in this part of your day.
+            </p>
+            <span class="home-note-signoff">Take your time. Stay awhile.</span>
+        </div>
+    </section>
 </main>
 
-
-<!-- =====================================================
-     EMOTION PAGE
-     ===================================================== -->
-
-<main
-    id="emotion-page"
-    style="display:none;"
->
-
+<main id="emotion-page" style="display:none;">
     <section class="emotion-header">
-
-        <button
-            type="button"
-            id="back-button"
-            class="back-button"
-        >
-            ← Back
-        </button>
-
-        <p
-            id="selected-emotion-icon"
-            class="large-emotion-icon"
-        ></p>
-
+        <button type="button" id="back-button" class="back-button">← Back</button>
+        <p id="selected-emotion-icon" class="large-emotion-icon"></p>
         <h1 id="selected-emotion-title"></h1>
-
         <p id="selected-emotion-description"></p>
-
     </section>
-
-
-    <!-- =================================================
-         SONGS
-         ================================================= -->
 
     <section class="songs-section">
-
         <div class="songs-heading">
-
             <div>
-
-                <p class="eyebrow">
-                    YOUR SOUNDSPACE
-                </p>
-
-                <h2>
-                    25 songs for your mood
-                </h2>
-
-                <p>
-                    Explore music selected to fit the feeling
-                    you're experiencing.
-                </p>
-
+                <p class="eyebrow">YOUR SOUNDSPACE</p>
+                <h2>25 songs for your mood</h2>
+                <p>Explore music selected to fit the feeling you're experiencing.</p>
             </div>
-
-
-            <button
-                type="button"
-                id="surprise-button"
-                class="surprise-button"
-            >
-                🎲 Surprise Me
-            </button>
-
+            <button type="button" id="surprise-button" class="surprise-button">🎲 Surprise Me</button>
         </div>
 
-
-        <!-- =================================================
-             QUEUE CONTROLS
-             ================================================= -->
-
-        <div
-            class="queue-controls"
-            aria-label="Music queue controls"
-        >
-
-            <button
-                type="button"
-                id="previous-song"
-                class="queue-button"
-            >
-                ⏮ Previous
-            </button>
-
-
-            <button
-                type="button"
-                id="shuffle-button"
-                class="queue-button"
-            >
-                🔀 Shuffle
-            </button>
-
-
-            <button
-                type="button"
-                id="reshuffle-button"
-                class="queue-button"
-            >
-                🔄 Reshuffle
-            </button>
-
-
-            <button
-                type="button"
-                id="next-song"
-                class="queue-button"
-            >
-                Next ⏭
-            </button>
-
+        <div class="queue-controls" aria-label="Music queue controls">
+            <button type="button" id="previous-song" class="queue-button">⏮ Previous</button>
+            <button type="button" id="shuffle-button" class="queue-button">🔀 Shuffle</button>
+            <button type="button" id="reshuffle-button" class="queue-button">🔄 Reshuffle</button>
+            <button type="button" id="next-song" class="queue-button">Next ⏭</button>
         </div>
 
-
-        <!-- =================================================
-             SONG LIST
-             ================================================= -->
-
-        <div
-            id="song-list"
-            class="song-list"
-        ></div>
-
+        <div id="song-list" class="song-list"></div>
     </section>
 
-
-    <!-- =================================================
-         PLAYER / SELECTED SONG
-         ================================================= -->
-
-    <section
-        id="player-section"
-        class="player-section"
-        style="display:none;"
-    >
-
+    <section id="player-section" class="player-section" style="display:none;">
         <div class="player-content">
-
-            <p class="player-label">
-                SELECTED FOR YOU
-            </p>
-
-
-            <h3 id="player-song-title"></h3>
-
-
+            <p class="eyebrow">NOW EXPLORING</p>
+            <h2 id="player-song-title"></h2>
             <p id="player-song-artist"></p>
-
-
-            <p
-                id="player-song-reason"
-                class="player-reason"
-            ></p>
-
-<div class="player-controls">
-
-    <button
-        type="button"
-        id="player-previous"
-        class="player-control-button"
-    >
-        ⏮
-    </button>
-
-    <button
-        type="button"
-        id="try-another-button"
-        class="player-control-button"
-    >
-        🔄 Try Another
-    </button>
-
-    <button
-        type="button"
-        id="player-next"
-        class="player-control-button"
-    >
-        ⏭
-    </button>
-
-</div>
-         
-
-
-            <a
-                id="listen-link"
-                href="#"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="listen-button"
-            >
-                🎵 Listen to this song on Spotify
-            </a>
-
+            <p id="player-song-reason"></p>
+            <a id="spotify-link" class="spotify-button" href="#" target="_blank" rel="noopener noreferrer">Listen on Spotify ↗</a>
         </div>
-
     </section>
-
 </main>
 
-
-<!-- =====================================================
-     WHY IT WORKS
-     ===================================================== -->
-
-<main
-    id="why-page"
-    class="information-page"
-    style="display:none;"
->
-
+<main id="why-page" class="information-page" style="display:none;">
     <section class="information-hero">
-
-        <p class="eyebrow">
-            THE IDEA BEHIND SOUNDSPACE
-        </p>
-
-        <h1>
-            Why It Works
-        </h1>
-
-        <p>
-            SoundSpace starts with something simple:
-            the music we choose can influence the atmosphere we experience.
-        </p>
-
+        <p class="eyebrow">THE IDEA BEHIND THE EXPERIENCE</p>
+        <h1>Why SoundSpace?</h1>
+        <p>Because music can be part of how we experience, express and understand our emotions.</p>
     </section>
-
 
     <section class="information-grid">
-
-
-        <article class="information-card">
-
-            <div class="information-icon">
-                🎧
-            </div>
-
-            <h2>
-                Start with the feeling
-            </h2>
-
+        <article class="about-card">
+            <div class="information-icon">🎧</div>
+            <h2>Music meets emotion</h2>
             <p>
-                Instead of searching endlessly for a song,
-                SoundSpace begins by asking how you feel.
-                You choose the emotion that best represents
-                your current moment.
+                SoundSpace starts with how you feel rather than asking you
+                to search through endless genres and playlists.
             </p>
-
         </article>
 
-
-        <article class="information-card">
-
-            <div class="information-icon">
-                🎵
-            </div>
-
-            <h2>
-                Music meets emotion
-            </h2>
-
+        <article class="about-card">
+            <div class="information-icon">🌿</div>
+            <h2>A moment for yourself</h2>
             <p>
-                Every emotion has its own collection of songs.
-                The selections consider qualities such as
-                tempo, energy, atmosphere, melody and the
-                emotional character of the music.
+                Whether you want something energetic, reflective or calming,
+                SoundSpace helps you explore music that fits your moment.
             </p>
-
         </article>
 
-
-        <article class="information-card">
-
-            <div class="information-icon">
-                🌿
-            </div>
-
-            <h2>
-                A moment to reset
-            </h2>
-
+        <article class="about-card">
+            <div class="information-icon">✨</div>
+            <h2>Discover something new</h2>
             <p>
-                SoundSpace is not designed to make an emotion
-                disappear instantly. Instead, it gives you a
-                simple musical space where you can pause,
-                listen and gradually shift your atmosphere.
+                Explore familiar favourites and discover songs and artists
+                you might not have found otherwise.
             </p>
-
         </article>
-
-
-        <article class="information-card">
-
-            <div class="information-icon">
-                💭
-            </div>
-
-            <h2>
-                Why these emotions?
-            </h2>
-
-            <p>
-                Happiness represents positive emotional states,
-                while sadness, anger, anxiety and irritation
-                represent emotions teenagers may experience
-                when dealing with stress, pressure and difficult
-                moments.
-            </p>
-
-        </article>
-
-
-        <article class="information-card">
-
-            <div class="information-icon">
-                ✨
-            </div>
-
-            <h2>
-                Simple by design
-            </h2>
-
-            <p>
-                SoundSpace keeps the experience simple.
-                You do not have to describe everything you're
-                going through. Choose a feeling, explore the
-                music and give yourself a moment.
-            </p>
-
-        </article>
-
-
-        <article class="information-card">
-
-            <div class="information-icon">
-                ❤️
-            </div>
-
-            <h2>
-                Music as a companion
-            </h2>
-
-            <p>
-                Music cannot solve every problem, but it can
-                become a meaningful companion during difficult
-                moments. SoundSpace was created to make finding
-                that musical companion easier.
-            </p>
-
-        </article>
-
     </section>
-
 </main>
 
-
-<!-- =====================================================
-     ABOUT
-     ===================================================== -->
-
-<main
-    id="about-page"
-    class="information-page"
-    style="display:none;"
->
-
+<main id="about-page" class="information-page" style="display:none;">
     <section class="information-hero">
-
-        <p class="eyebrow">
-            THE STORY OF SOUNDSPACE
-        </p>
-
-        <h1>
-            About SoundSpace
-        </h1>
-
-        <p>
-            A music-based idea created from a love for music
-            and a desire to help people navigate stressful moments.
-        </p>
-
+        <p class="eyebrow">GET TO KNOW US</p>
+        <h1>About SoundSpace</h1>
+        <p>A music-discovery experience built around the way we feel.</p>
     </section>
 
-
     <section class="about-content">
-
-
         <article class="about-card">
-
-            <div class="information-icon">
-                💡
-            </div>
-
-            <h2>
-                What inspired SoundSpace?
-            </h2>
-
+            <div class="information-icon">🎵</div>
+            <h2>What is SoundSpace?</h2>
             <p>
-                SoundSpace began with a simple question:
-                if teenagers experience stress and pressure,
-                could music become a simple way to help them
-                create a calmer and more positive moment?
+                SoundSpace is a mood-based music discovery website.
+                It helps people explore songs that connect with the
+                emotions they are experiencing.
             </p>
-
             <p>
-                I love music, and I wanted to explore a practical
-                way of combining that interest with a problem
-                that many young people experience.
+                It is designed to offer a welcoming space for anyone
+                who wants to express a feeling, enjoy music or take
+                a moment for themselves.
             </p>
-
         </article>
 
-
         <article class="about-card">
-
-            <div class="information-icon">
-                🎯
-            </div>
-
-            <h2>
-                Who is SoundSpace for?
-            </h2>
-
+            <div class="information-icon">💜</div>
+            <h2>Who is it for?</h2>
             <p>
-                SoundSpace is for anyone who loves music or is
-                going through a stressful moment, but it is
-                especially designed with teenagers in mind.
+                SoundSpace is for anyone who enjoys music and wants
+                to find songs that fit a particular moment.
+                It has a special focus on making music discovery
+                approachable for teenagers.
             </p>
-
-            <p>
-                It is also for people who simply want to discover
-                music that fits the feeling they are experiencing.
-            </p>
-
         </article>
 
-
         <article class="about-card">
-
-            <div class="information-icon">
-                🌎
-            </div>
-
-            <h2>
-                What makes SoundSpace different?
-            </h2>
-
+            <div class="information-icon">🌎</div>
+            <h2>What makes SoundSpace different?</h2>
             <p>
                 SoundSpace does not begin with a genre, artist or
                 random playlist. It begins with an emotion.
             </p>
-
             <p>
                 You tell SoundSpace how you feel, and the experience
-                takes you toward music that fits that emotional
-                atmosphere.
+                takes you toward music that fits that emotional atmosphere.
             </p>
-
         </article>
 
-
         <article class="about-card">
-
-            <div class="information-icon">
-                🚀
-            </div>
-
-            <h2>
-                The bigger vision
-            </h2>
-
+            <div class="information-icon">🚀</div>
+            <h2>The bigger vision</h2>
             <p>
                 The goal is for SoundSpace to become something
                 people can remember and return to whenever they
-                need a musical moment of calm, reflection,
+                want a musical moment of calm, reflection,
                 encouragement or energy.
             </p>
-
-            <p>
-                Whether someone discovers an older favourite or
-                an updated song that fits their moment, SoundSpace
-                should make finding that music easier.
-            </p>
-
         </article>
 
-
         <article class="about-card">
-
-            <div class="information-icon">
-                🌱
-            </div>
-
-            <h2>
-                Where it started
-            </h2>
-
+            <div class="information-icon">🌱</div>
+            <h2>Where it started</h2>
             <p>
                 SoundSpace started as a personal idea: identify a
                 problem, think of a practical solution and use
                 technology to bring that solution to life.
             </p>
-
             <p>
                 What began as an idea became a website that combines
                 music, emotions and technology in one place.
             </p>
-
         </article>
-<section class="music-discovery-section">
-
-    <div class="section-label">
-        DISCOVER SOMETHING NEW
-    </div>
-
-    <h2>
-        Your next favorite song might be waiting here.
-    </h2>
-
-    <p>
-        SoundSpace isn't only about finding music that matches
-        how you feel right now. It's also a space for discovering
-        songs you may have never heard before.
-    </p>
-
-    <p>
-        We want SoundSpace to introduce you to music that is
-        actually worth listening to — from familiar favorites
-        to underrated tracks and artists that deserve more
-        attention. Not everything has to be trending to be good.
-    </p>
-
-    <p>
-        Whether you're looking for something that matches your
-        mood or simply want to discover your next favorite song,
-        SoundSpace is here to help you find it.
-    </p>
-
-</section>
-    
-
-</main>
-
-
-<!-- =====================================================
-     FEEDBACK
-     ===================================================== -->
-
-<main
-    id="feedback-page"
-    class="information-page"
-    style="display:none;"
->
-
-    <section class="information-hero">
-
-        <p class="eyebrow">
-            HELP US IMPROVE SOUNDSPACE
-        </p>
-
-        <h1>
-            Your Feedback
-        </h1>
-
-        <p>
-            Tell us about your experience. Your answers help
-            shape the future of SoundSpace.
-        </p>
-
     </section>
 
+    <section class="music-discovery-section">
+        <div class="section-label">DISCOVER SOMETHING NEW</div>
+        <h2>Your next favourite song might be waiting here.</h2>
+        <p>
+            SoundSpace isn't only about finding music that matches
+            how you feel right now. It's also a space for discovering
+            songs you may have never heard before.
+        </p>
+        <p>
+            We want SoundSpace to introduce you to music that is
+            actually worth listening to — from familiar favourites
+            to underrated tracks and artists that deserve more attention.
+        </p>
+        <p>
+            Whether you're looking for something that matches your
+            mood or simply want to discover your next favourite song,
+            SoundSpace is here to help you find it.
+        </p>
+    </section>
+</main>
+
+<main id="feedback-page" class="information-page" style="display:none;">
+    <section class="information-hero">
+        <p class="eyebrow">HELP US IMPROVE SOUNDSPACE</p>
+        <h1>Your Feedback</h1>
+        <p>Tell us about your experience. Your answers help shape the future of SoundSpace.</p>
+    </section>
 
     <section class="feedback-page-card">
-
-        <div class="information-icon">
-            💬
-        </div>
-
-        <h2>
-            Quick SoundSpace Check-In
-        </h2>
-
-        <p>
-            Answer a few questions about your experience.
-        </p>
-
+        <div class="information-icon">💬</div>
+        <h2>Quick SoundSpace Check-In</h2>
+        <p>Answer a few questions about your experience.</p>
 
         <form id="feedback-form">
-
-
             <div class="feedback-question">
-
-                <label>
-                    1. Which emotion did you explore?
-                </label>
-
-                <select
-                    id="feedback-emotion"
-                    required
-                >
-
-                    <option value="">
-                        Choose an emotion
-                    </option>
-
-                    <option value="happiness">
-                        😊 Happiness
-                    </option>
-
-                    <option value="sadness">
-                        😔 Sadness
-                    </option>
-
-                    <option value="anger">
-                        😡 Anger
-                    </option>
-
-                    <option value="anxiety">
-                        😰 Anxiety
-                    </option>
-
-                    <option value="irritation">
-                        😤 Irritation
-                    </option>
-
+                <label for="feedback-emotion">1. Which emotion did you explore?</label>
+                <select id="feedback-emotion" required>
+                    <option value="">Choose an emotion</option>
+                    <option value="happiness">😊 Happiness</option>
+                    <option value="sadness">😔 Sadness</option>
+                    <option value="anger">😡 Anger</option>
+                    <option value="anxiety">😰 Anxiety</option>
+                    <option value="irritation">😤 Irritation</option>
                 </select>
-
             </div>
 
-
             <div class="feedback-question">
-
-                <label>
-                    2. Did the music fit how you were feeling?
-                </label>
-
+                <label>2. Did the music fit how you were feeling?</label>
                 <div class="feedback-choice-row">
-
-                    <button
-                        type="button"
-                        class="choice-button"
-                        data-value="yes"
-                    >
-                        Yes
-                    </button>
-
-                    <button
-                        type="button"
-                        class="choice-button"
-                        data-value="somewhat"
-                    >
-                        Somewhat
-                    </button>
-
-                    <button
-                        type="button"
-                        class="choice-button"
-                        data-value="no"
-                    >
-                        Not really
-                    </button>
-
+                    <button type="button" class="choice-button" data-value="yes">Yes</button>
+                    <button type="button" class="choice-button" data-value="somewhat">Somewhat</button>
+                    <button type="button" class="choice-button" data-value="no">Not really</button>
                 </div>
-
-                <input
-                    type="hidden"
-                    id="feedback-fit"
-                >
-
+                <input type="hidden" id="feedback-fit">
             </div>
 
-
             <div class="feedback-question">
-
-                <label>
-                    3. Was SoundSpace helpful?
-                </label>
-
+                <label>3. Was SoundSpace helpful?</label>
                 <div class="feedback-choice-row">
-
-                    <button
-                        type="button"
-                        class="helpful-choice"
-                        data-value="yes"
-                    >
-                        👍 Yes
-                    </button>
-
-                    <button
-                        type="button"
-                        class="helpful-choice"
-                        data-value="somewhat"
-                    >
-                        🙂 A little
-                    </button>
-
-                    <button
-                        type="button"
-                        class="helpful-choice"
-                        data-value="no"
-                    >
-                        👎 Not really
-                    </button>
-
+                    <button type="button" class="helpful-choice" data-value="yes">👍 Yes</button>
+                    <button type="button" class="helpful-choice" data-value="somewhat">🙂 A little</button>
+                    <button type="button" class="helpful-choice" data-value="no">👎 Not really</button>
                 </div>
-
-                <input
-                    type="hidden"
-                    id="feedback-helpful"
-                >
-
+                <input type="hidden" id="feedback-helpful">
             </div>
-
 
             <div class="feedback-question">
-
-                <label>
-                    4. What could we improve?
-                </label>
-
-                <textarea
-                    id="feedback-improvement"
-                    placeholder="Tell us what you would change, add or improve..."
-                    rows="5"
-                ></textarea>
-
+                <label for="feedback-improvement">4. What could we improve?</label>
+                <textarea id="feedback-improvement" placeholder="Tell us what you would change, add or improve..." rows="5"></textarea>
             </div>
-
 
             <div class="feedback-question">
-
-                <label>
-                    5. What did you like most about SoundSpace?
-                </label>
-
-                <textarea
-                    id="feedback-liked"
-                    placeholder="The songs, design, emotion cards, idea, etc..."
-                    rows="4"
-                ></textarea>
-
+                <label for="feedback-liked">5. What did you like most about SoundSpace?</label>
+                <textarea id="feedback-liked" placeholder="The songs, design, emotion cards, idea, etc..." rows="4"></textarea>
             </div>
 
-
-            <button
-                type="submit"
-                class="submit-feedback"
-            >
-                Send Feedback ✨
-            </button>
-
-
-            <p
-                id="full-feedback-message"
-                class="feedback-message"
-            ></p>
-
+            <button type="submit" class="submit-feedback">Send Feedback ✨</button>
+            <p id="full-feedback-message" class="feedback-message"></p>
         </form>
-
     </section>
-
 </main>
 
-
-<!-- =====================================================
-     INSIGHTS
-     ===================================================== -->
-
-<main
-    id="insights-page"
-    style="display:none;"
->
-
+<main id="insights-page" style="display:none;">
     <section class="insights-header">
-
-        <p class="eyebrow">
-            SOUNDSPACE INSIGHTS
-        </p>
-
-        <h1>
-            Your SoundSpace Insights
-        </h1>
-
-        <p>
-            See how SoundSpace has been used.
-        </p>
-
+        <p class="eyebrow">SOUNDSPACE INSIGHTS</p>
+        <h1>Your SoundSpace Insights</h1>
+        <p>See how SoundSpace has been used.</p>
     </section>
-
 
     <section class="insights-grid">
-
         <div class="insight-card">
-
-            <h3>
-                Total Uses
-            </h3>
-
-            <p id="total-uses">
-                0
-            </p>
-
+            <h3>Total Uses</h3>
+            <p id="total-uses">0</p>
         </div>
-
-
         <div class="insight-card">
-
-            <h3>
-                Helpful Responses
-            </h3>
-
-            <p id="helpful-count">
-                0
-            </p>
-
+            <h3>Helpful Responses</h3>
+            <p id="helpful-count">0</p>
         </div>
-
-
         <div class="insight-card">
-
-            <h3>
-                Most Selected Emotion
-            </h3>
-
-            <p id="most-used-emotion">
-                —
-            </p>
-
+            <h3>Most Selected Emotion</h3>
+            <p id="most-used-emotion">—</p>
         </div>
-
     </section>
-
 
     <section class="emotion-statistics">
-
-        <h2>
-            Emotion Usage
-        </h2>
-
+        <h2>Emotion Usage</h2>
         <div id="emotion-statistics-list"></div>
-
     </section>
-
 
     <section class="usage-history">
-
-        <h2>
-            When SoundSpace Was Used
-        </h2>
-
+        <h2>When SoundSpace Was Used</h2>
         <div id="usage-history-list"></div>
-
     </section>
-
 </main>
 
-
-<!-- =====================================================
-     FOOTER
-     ===================================================== -->
-
 <footer class="site-footer">
-
-    <p>
-        <strong>@SoundSpace 2026</strong>
-    </p>
-
-    <p>
-        Developed by
-        <strong>Amaechi-Orah Chimamanda Vanessa</strong>
-    </p>
-
-    <p>
-        Music for how you feel.
-    </p>
-
+    <p><strong>© SoundSpace 2026</strong></p>
+    <p>Developed by <strong>Amaechi-Orah Chimamanda Vanessa</strong></p>
+    <p>Music for how you feel.</p>
 </footer>
 
-
-<script src="./script.js?v=20260826"></script>
+<script src="./script.js?v=20261218"></script>
 </body>
 </html>
