@@ -3536,3 +3536,19 @@ nav ul,
     --sage-light: #e6eddf;
     --purple: #52664f;
 }
+
+.hero-image-caption {
+    display: block;
+    width: auto !important;
+    max-width: 100%;
+    margin: 18px auto 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    outline: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    text-align: center;
+    color: #626b60;
+    font-size: 16px;
+    line-height: 1.6;
+}
