@@ -3488,3 +3488,51 @@ nav ul,
         font-size: clamp(2.7rem, 13vw, 4rem);
     }
 }
+
+
+/* SOUNDSPACE — HERO FINISHING TOUCHES */
+
+/* Make the hero link look elegant, not like a button */
+#home-page a {
+    background: transparent !important;
+    color: #52664f !important;
+    border: none !important;
+    box-shadow: none !important;
+    text-decoration: underline;
+    text-decoration-color: #b6a16d;
+    text-underline-offset: 5px;
+    padding: 0 !important;
+}
+
+/* Remove the unwanted long outline around the final hero sentence */
+#home-page .hero p:last-of-type,
+#home-page .hero-section p:last-of-type,
+#home-page .hero-content p:last-of-type {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    width: auto !important;
+    max-width: 100% !important;
+    display: block;
+    padding: 0 !important;
+    margin: 18px auto 0 !important;
+}
+
+/* Keep the hero text balanced */
+#home-page .hero,
+#home-page .hero-section,
+#home-page .hero-content {
+    text-align: center;
+}
+
+/* Keep the natural SoundSpace palette */
+:root {
+    --background: #f4f1e8;
+    --background-deep: #e8e3d8;
+    --text: #252a24;
+    --muted: #70776d;
+    --sage: #9caf88;
+    --sage-light: #e6eddf;
+    --purple: #52664f;
+}
