@@ -3595,3 +3595,26 @@ nav ul,
     content: none !important;
     display: none !important;
 }
+
+/* SOUNDSPACE 2.0 — MOOD CARD INTERACTIONS */
+
+.emotion-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.emotion-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 35px rgba(45, 61, 48, 0.14);
+}
+
+.emotion-card:focus-visible {
+    outline: 3px solid #879477;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .emotion-card {
+        transition: none;
+    }
+}
