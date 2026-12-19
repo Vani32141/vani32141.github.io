@@ -3570,25 +3570,28 @@ nav ul,
     box-shadow: none !important;
 }
 
-
-/* Fix the border around the SoundSpace home note section */
+/* SoundSpace — clean home note section */
 
 .home-note-section {
     border: none !important;
     outline: none !important;
     box-shadow: none !important;
+    background: transparent !important;
+    background-image: none !important;
 }
 
 .home-note-copy {
     border: none !important;
     outline: none !important;
     box-shadow: none !important;
+    background: transparent !important;
+    background-image: none !important;
 }
 
 .home-note-section::before,
 .home-note-section::after,
 .home-note-copy::before,
 .home-note-copy::after {
-    border: none !important;
-    box-shadow: none !important;
+    content: none !important;
+    display: none !important;
 }
