@@ -193,185 +193,260 @@ const moodData = {
         description:
             "Keep the good feeling going with upbeat, energetic and positive music.",
 
-        songs: [
+       
+songs: [
+  {
+    title: "Espresso",
+    artist: "Sabrina Carpenter",
+    why: "Playful, breezy and full of personality, this song captures the fun of feeling confident and enjoying yourself. Its light production makes it a great match for carefree happiness."
+  },
+  {
+    title: "HOT TO GO!",
+    artist: "Chappell Roan",
+    why: "This is happiness in its most energetic form. Its lively pop sound and playful delivery suit moments when you feel excited, expressive and ready to have fun."
+  },
+  {
+    title: "APT.",
+    artist: "ROSÉ & Bruno Mars",
+    why: "Built around a playful chant and an infectious rhythm, this song feels like an invitation to celebrate. It suits spontaneous fun, laughter and shared excitement."
+  },
+  {
+    title: "Golden",
+    artist: "HUNTR/X",
+    why: "Its uplifting sound and confident message capture the feeling of discovering your strengths and embracing new possibilities. It suits happiness mixed with hope and self-belief."
+  },
+  {
+    title: "Man I Need",
+    artist: "Olivia Dean",
+    why: "With its warm vocals and cheerful, soulful sound, this song brings a softer kind of happiness. It suits moments when you feel appreciated, emotionally comfortable and full of warmth."
+  },
+  {
+    title: "Daisies",
+    artist: "Justin Bieber",
+    why: "Its gentle, bright pop sound creates an easygoing atmosphere. It works for relaxed happiness, when you are enjoying the present and don't need anything particularly extraordinary to happen."
+  },
+  {
+    title: "Chanel",
+    artist: "Tyla",
+    why: "Its smooth, rhythmic production gives it a playful and confident energy. It adds a contemporary South African sound for moments when you feel lively and self-assured."
+  },
+  {
+    title: "Woman Commando",
+    artist: "Ayra Starr ft. Anitta & Coco Jones",
+    why: "Its bold production and energetic performances celebrate confidence and individuality. It fits happiness that comes from feeling capable, expressive and comfortable being yourself."
+  },
+  {
+    title: "Commas",
+    artist: "Ayra Starr",
+    why: "The confident delivery and lively Afrobeats production make this a fitting choice for celebrating personal progress. It suits moments when you feel proud of yourself and grateful for how far you have come."
+  },
+  {
+    title: "Flowers",
+    artist: "Miley Cyrus",
+    why: "Its upbeat pop sound and message of self-appreciation make it suitable for happiness rooted in independence. It is a reminder that enjoying your own company can be a genuinely positive experience."
+  },
+  {
+    title: "Houdini",
+    artist: "Dua Lipa",
+    why: "The energetic disco-pop production gives this track a sense of movement and excitement. It suits moments when you want to dance, feel lively and enjoy the atmosphere."
+  },
+  {
+    title: "Dance the Night",
+    artist: "Dua Lipa",
+    why: "Its sparkling production and danceable rhythm create a celebratory atmosphere. It is a natural fit for happy occasions, carefree evenings and moments when music makes everything feel brighter."
+  },
+  {
+    title: "BIRDS OF A FEATHER",
+    artist: "Billie Eilish",
+    why: "Its breezy melody and warm sound capture the happiness of feeling connected to someone important. It offers a softer, affectionate expression of joy."
+  },
+  {
+    title: "Beautiful Things",
+    artist: "Benson Boone",
+    why: "The song moves between reflective moments and an energetic chorus, capturing the excitement of recognising how meaningful life can be. It suits happiness accompanied by gratitude."
+  },
+  {
+    title: "Illusion",
+    artist: "Dua Lipa",
+    why: "Its bright dance production and confident energy make it an enjoyable choice for feeling free, playful and in control of your own happiness."
+  },
+  {
+    title: "Levitating",
+    artist: "Dua Lipa",
+    why: "Its disco-inspired rhythm and buoyant production create a feeling of effortless fun. It suits moments when you feel energetic, cheerful and ready to move."
+  },
+  {
+    title: "Sunday Best",
+    artist: "Surfaces",
+    why: "The relaxed groove and optimistic atmosphere capture the pleasure of an ordinary day going well. It is ideal for simple happiness and appreciating the little things."
+  },
+  {
+    title: "Juice",
+    artist: "Lizzo",
+    why: "Its lively funk-inspired sound and confident delivery make it a celebration of personality and self-expression. It fits moments when you feel good about yourself and want to enjoy that feeling."
+  },
+  {
+    title: "Jerusalema",
+    artist: "Master KG ft. Nomcebo Zikode",
+    why: "Its recognisable South African house rhythm creates a joyful, communal atmosphere. It suits happiness expressed through dancing, togetherness and shared celebration."
+  },
+  {
+    title: "Dynamite",
+    artist: "BTS",
+    why: "Its bright disco-pop sound and energetic delivery make it a strong choice for carefree happiness. It captures the excitement of enjoying music and having a genuinely fun time."
+  },
+  {
+    title: "Butter",
+    artist: "BTS",
+    why: "Smooth, playful and rhythmically catchy, this song brings a confident and cheerful energy. It works well when you want something lighthearted that makes you feel lively."
+  },
+  {
+    title: "About Damn Time",
+    artist: "Lizzo",
+    why: "Its funky rhythm and uplifting atmosphere capture the feeling of finally enjoying yourself after a demanding period. It suits happiness mixed with relief and renewed confidence."
+  },
+  {
+    title: "Higher Love",
+    artist: "Kygo & Whitney Houston",
+    why: "The combination of Whitney Houston's powerful vocals and Kygo's uplifting production creates an expansive, feel-good sound. It suits moments when you feel hopeful and emotionally lifted."
+  },
+  {
+    title: "Iko Iko",
+    artist: "Justin Wellington ft. Small Jam",
+    why: "Its playful island-inspired rhythm gives the song a carefree, celebratory quality. It adds a different musical flavour for moments when happiness means dancing and enjoying yourself."
+  },
+  {
+    title: "Golden",
+    artist: "Harry Styles",
+    why: "Its bright guitar sound and energetic delivery create a feeling of freedom and possibility. It is a good fit for sunny days, fresh beginnings and uncomplicated happiness."
+  },
+  {
+    title: "Toast",
+    artist: "Koffee",
+    why: "Its relaxed reggae rhythm and appreciative message celebrate progress, gratitude and the good things in life. It suits a calm but confident kind of happiness."
+  },
+  {
+    title: "Ye",
+    artist: "Burna Boy",
+    why: "Its relaxed Afrobeats groove and confident delivery give the song a celebratory character. It suits moments when you feel comfortable, self-assured and ready to enjoy life."
+  },
+  {
+    title: "Can't Stop the Feeling!",
+    artist: "Justin Timberlake",
+    why: "Its lively beat and infectious energy make it a natural match for carefree joy. It suits moments when you feel like moving, singing along and enjoying everything around you."
+  },
+  {
+    title: "Uptown Funk",
+    artist: "Mark Ronson ft. Bruno Mars",
+    why: "The energetic funk sound and playful performance make this song feel like a celebration from beginning to end. It suits confident, outgoing and high-energy happiness."
+  },
+  {
+    title: "Happy",
+    artist: "Pharrell Williams",
+    why: "Its cheerful rhythm and uncomplicated message make it an obvious choice for genuine happiness. It works especially well for moments when you feel lighthearted and simply want to enjoy yourself."
+  },
+  {
+    title: "Best Day of My Life",
+    artist: "American Authors",
+    why: "Its energetic rhythm and triumphant sound capture the excitement of a particularly memorable day. It suits happiness that comes with achievement, anticipation and enthusiasm."
+  },
+  {
+    title: "Treasure",
+    artist: "Bruno Mars",
+    why: "Inspired by retro funk and disco, this song has a bright, playful rhythm. Its lively sound makes it a good fit for upbeat moods and moments of carefree enjoyment."
+  },
+  {
+    title: "Firework",
+    artist: "Katy Perry",
+    why: "Its powerful build and uplifting message celebrate individuality and possibility. It suits moments when you feel proud of yourself, hopeful and excited about what you can achieve."
+  },
+  {
+    title: "Feel It Still",
+    artist: "Portugal. The Man",
+    why: "Its catchy alternative-pop groove and playful energy bring a slightly different sound to the collection. It suits moments when you feel spirited, mischievous and ready to enjoy yourself."
+  },
+  {
+    title: "Rather Be",
+    artist: "Clean Bandit ft. Jess Glynne",
+    why: "Its combination of electronic production and classical-inspired strings creates an uplifting, danceable sound. It suits happiness that comes from feeling connected and enjoying where you are."
+  },
+  {
+    title: "Good Life",
+    artist: "OneRepublic",
+    why: "Its energetic production and appreciative outlook celebrate the unexpected experiences that make life memorable. It suits moments when you feel grateful for your journey."
+  },
+  {
+    title: "Shake It Off",
+    artist: "Taylor Swift",
+    why: "Its playful pop production encourages a lighthearted attitude. It fits moments when you want to stop worrying about little things, enjoy yourself and focus on having fun."
+  },
+  {
+    title: "Crazy in Love",
+    artist: "Beyoncé ft. Jay-Z",
+    why: "Its instantly recognisable horns and energetic rhythm make it an exciting addition. It brings a bold, confident kind of happiness to the collection."
+  },
+  {
+    title: "Hey Ya!",
+    artist: "Outkast",
+    why: "Its unusual rhythm and infectious energy make it a memorable feel-good track. The playful production suits moments when you want something different, lively and fun."
+  },
+  {
+    title: "Hips Don't Lie",
+    artist: "Shakira ft. Wyclef Jean",
+    why: "Its Latin-inspired rhythm and lively percussion create an energetic, danceable atmosphere. It suits happiness expressed through movement, music and celebration."
+  },
+  {
+    title: "Suddenly I See",
+    artist: "KT Tunstall",
+    why: "Its bright guitar sound and energetic vocals capture a feeling of possibility and admiration. It is a fitting choice for optimistic moments when you feel inspired."
+  },
+  {
+    title: "Unwritten",
+    artist: "Natasha Bedingfield",
+    why: "Its optimistic message and uplifting pop sound celebrate new beginnings. It suits happiness mixed with anticipation, curiosity and excitement about the future."
+  },
+  {
+    title: "Beautiful Soul",
+    artist: "Jesse McCartney",
+    why: "Its cheerful pop melody gives it a light, youthful sound. It adds a nostalgic expression of happiness and a reminder of the uncomplicated enjoyment that music can bring."
+  },
+  {
+    title: "I Gotta Feeling",
+    artist: "The Black Eyed Peas",
+    why: "Its celebratory production captures the anticipation of a fun and memorable occasion. It is a good match for excitement, group celebrations and happy gatherings."
+  },
+  {
+    title: "September",
+    artist: "Earth, Wind & Fire",
+    why: "Its vibrant horns, memorable rhythm and joyful vocals give this classic a wonderfully celebratory feeling. It brings timeless disco energy into the collection."
+  },
+  {
+    title: "Lovely Day",
+    artist: "Bill Withers",
+    why: "Not every happy moment has to be loud. Its warm vocals and relaxed groove capture the quiet pleasure of appreciating a beautiful day."
+  },
+  {
+    title: "Three Little Birds",
+    artist: "Bob Marley & The Wailers",
+    why: "Its relaxed reggae rhythm and reassuring message create a comforting sense of optimism. It suits happiness that feels peaceful, steady and free from the need to rush."
+  },
+  {
+    title: "Dancing Queen",
+    artist: "ABBA",
+    why: "Its memorable melody and sparkling disco rhythm capture the excitement of carefree enjoyment. It is a natural choice for dancing, celebrations and moments when you simply want to have fun."
+  },
+  {
+    title: "Sir Duke",
+    artist: "Stevie Wonder",
+    why: "The vibrant horns and infectious groove make this song feel like a celebration of music itself. It suits joyful moments when you want to appreciate rhythm, creativity and pure musical fun."
+  },
+  {
+    title: "Pata Pata",
+    artist: "Miriam Makeba",
+    why: "This South African classic has a lively, playful rhythm that makes it difficult to listen to passively. It brings a timeless expression of musical joy into the collection."
+  }
+]
 
-            {
-                title: "Happy",
-                artist: "Pharrell Williams",
-                why:
-                    "Sometimes you are already having a good day and just need a song that matches your energy. Its bright beat and simple, joyful sound make it easy to smile, move around and stay in that positive moment."
-            },
-
-            {
-                title: "Can't Stop the Feeling!",
-                artist: "Justin Timberlake",
-                why:
-                    "This is the kind of song that can make you want to get up and move without even thinking about it. Its bouncy rhythm and playful energy help keep a happy moment feeling lively."
-            },
-
-            {
-                title: "Levitating",
-                artist: "Dua Lipa",
-                why:
-                    "Its smooth disco-inspired beat feels light, fun and energetic. It works well when you want music that makes an ordinary moment feel a little more exciting."
-            },
-
-            {
-                title: "Uptown Funk",
-                artist: "Mark Ronson ft. Bruno Mars",
-                why:
-                    "The strong beat and confident energy make this song feel like a celebration. It is great for moments when you want to feel bold, playful and completely in the mood to have fun."
-            },
-
-            {
-                title: "Good as Hell",
-                artist: "Lizzo",
-                why:
-                    "When you need a reminder to feel good about yourself, this song brings confident and positive energy. It feels like putting yourself first and enjoying the moment without overthinking everything."
-            },
-
-            {
-                title: "Lush Life",
-                artist: "Zara Larsson",
-                why:
-                    "Its bright pop sound and carefree feeling make it easy to listen to when you just want to relax and enjoy yourself. It has the kind of energy that can make a simple day feel more fun."
-            },
-
-            {
-                title: "APT.",
-                artist: "ROSÉ & Bruno Mars",
-                why:
-                    "The catchy rhythm gives this song an instantly playful feeling. It works well when you are in a good mood and want something energetic enough to keep that excitement going."
-            },
-
-            {
-                title: "Golden",
-                artist: "HUNTR/X, EJAE, Audrey Nuna & REI AMI",
-                why:
-                    "Its energetic sound and confident delivery make it feel exciting and powerful. This is the kind of song for when you want to feel like you can walk into a room with your head held high."
-            },
-
-            {
-                title: "Flowers",
-                artist: "Miley Cyrus",
-                why:
-                    "This song has a confident, independent feeling that can make you appreciate yourself a little more. It fits moments when happiness comes from realizing that you can enjoy your own company too."
-            },
-
-            {
-                title: "Roar",
-                artist: "Katy Perry",
-                why:
-                    "Its big chorus and encouraging message make it feel like a confidence boost. It is perfect for those moments when you are feeling strong and want a song that matches that energy."
-            },
-
-            {
-                title: "Walking on a Dream",
-                artist: "Empire of the Sun",
-                why:
-                    "The dreamy production gives the song a feeling of freedom and possibility. It fits those moments when life feels exciting and you just want to enjoy where you are."
-            },
-
-            {
-                title: "Tongue Tied",
-                artist: "Grouplove",
-                why:
-                    "Its fast, colourful energy feels spontaneous and carefree. It sounds like the kind of song you would play during a fun memory with friends."
-            },
-
-            {
-                title: "Electric Love",
-                artist: "BØRNS",
-                why:
-                    "The bright production and soaring melody give the song an exciting, almost magical feeling. It works when you want your playlist to feel lively and full of energy."
-            },
-
-            {
-                title: "Young Folks",
-                artist: "Peter Bjorn and John",
-                why:
-                    "Its distinctive whistle and simple rhythm make the song feel playful and memorable. It has an easy-going happiness that does not feel forced."
-            },
-
-            {
-                title: "Anna Sun",
-                artist: "Walk the Moon",
-                why:
-                    "This song feels youthful, energetic and full of movement. It fits moments when you are enjoying life and do not want the good mood to end yet."
-            },
-
-            {
-                title: "Good Time",
-                artist: "Owl City & Carly Rae Jepsen",
-                why:
-                    "The song is built around the feeling of simply having fun. It is easy to put on when you are with people you enjoy being around or when you want to make your own day feel more cheerful."
-            },
-
-            {
-                title: "Sweet Disposition",
-                artist: "The Temper Trap",
-                why:
-                    "Its uplifting build creates a feeling of openness and freedom. It works beautifully when you are happy but also want something that feels a little bigger and more emotional."
-            },
-
-            {
-                title: "Dog Days Are Over",
-                artist: "Florence + The Machine",
-                why:
-                    "The growing energy makes the song feel like letting go and moving forward. It fits moments when something good has finally happened and you want to celebrate that feeling."
-            },
-
-            {
-                title: "Riptide",
-                artist: "Vance Joy",
-                why:
-                    "Its relaxed rhythm and catchy melody give it a warm, carefree personality. It is the kind of song that works for a calm kind of happiness."
-            },
-
-            {
-                title: "Shut Up and Dance",
-                artist: "Walk the Moon",
-                why:
-                    "Sometimes happiness does not need to be complicated—you just want to move. The fast beat and energetic chorus make this a great song for letting yourself have fun."
-            },
-
-            {
-                title: "Home",
-                artist: "Edward Sharpe & The Magnetic Zeros",
-                why:
-                    "The warm, communal feeling of this song can make happiness feel connected and comfortable. It fits moments when being around people you care about is part of what makes you feel good."
-            },
-
-            {
-                title: "On Top of the World",
-                artist: "Imagine Dragons",
-                why:
-                    "Its upbeat rhythm and optimistic sound match the feeling of accomplishing something or simply having a really good day. It feels like celebrating a small or big win."
-            },
-
-            {
-                title: "Send Me On My Way",
-                artist: "Rusted Root",
-                why:
-                    "The playful rhythm gives this song a sense of adventure. It works when you feel curious, free and ready to see where the day takes you."
-            },
-
-            {
-                title: "This Must Be the Place",
-                artist: "Talking Heads",
-                why:
-                    "Its warm, relaxed sound creates a quieter kind of happiness. It is for those peaceful moments when nothing dramatic is happening, but you still feel content."
-            },
-
-            {
-                title: "Island in the Sun",
-                artist: "Weezer",
-                why:
-                    "The laid-back melody makes the song feel like taking a break from everything. It fits a calm, sunny mood when you just want to breathe and enjoy the moment."
-            }
-
-        ]
-    },
 
 
     sadness: {
